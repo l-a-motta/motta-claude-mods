@@ -23,7 +23,7 @@
 {{TEST_CMD}}
 ```
 
-CI (`.github/workflows/ci.yml`) runs these checks, the agent-lane script tests (`node --test .github/scripts/*.test.mjs`) and a secret scan on every PR into `dev` or `main`.
+CI (`.github/workflows/ci.yml`) is the gate on every PR into `dev` or `main`; the workflow itself lists what it checks.
 
 ### Testing
 
@@ -31,7 +31,7 @@ CI (`.github/workflows/ci.yml`) runs these checks, the agent-lane script tests (
 
 ## Project Structure
 
-<!-- setup: one table row per top-level folder or key file, with what it holds. -->
+<!-- setup: one table row per top-level folder or key file, saying what belongs there (its role), not which files it holds today. -->
 
 | Path | Description |
 | ---- | ----------- |
@@ -78,7 +78,7 @@ Work happens on the [delivery board](https://github.com/orgs/{{OWNER}}/projects/
 
 ## Maintaining this file
 
-This file sets direction and context; it is not a history or a status report. State principles and point to the living source (`{{DESIGN_DOC}}`, the board) instead of copying its current state — no counts, issue numbers, dates or statuses here. Decisions made for current circumstances are edited where they live, with their rationale on the issue or PR. Knowledge a future session needs must live in the repo, not in anyone's private notes: when you learn a durable trap, add it to the doc that owns that area.
+This file sets direction and context; it is not a history or a status report. State principles and point to the living source (`{{DESIGN_DOC}}`, the board) instead of copying its current state — no counts, issue numbers, dates or statuses here. Decisions made for current circumstances are edited where they live, with their rationale on the issue or PR. Don't copy what a quick look at the repo confirms (a file's contents, a command's flags, what CI runs, a pinned version) and don't point at line numbers: name the file or the heading, and give the *why* the file cannot. Knowledge a future session needs must live in the repo, not in anyone's private notes: when you learn a durable trap, add it to the doc that owns that area.
 
 ## Resources
 
